@@ -273,5 +273,10 @@
         @if (Route::has('login'))
             <div class="h-14.5 hidden lg:block"></div>
         @endif
+        <!-- Tambahan Nama dan NIM -->
+<div class="mt-4 text-center text-gray-600">
+    <p><strong>BINTANG BILLAH P.W_G.211.23.0013</strong></p>
+</div>
+
     </body>
 </html>
